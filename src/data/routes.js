@@ -1,0 +1,59 @@
+import { lazy } from 'react'
+
+const AdminAppointment = lazy(() => import('../pages/AdminAppointment.jsx'))
+const AdminCalendar = lazy(() => import('../pages/AdminCalendar.jsx'))
+const AdminDashboard = lazy(() => import('../pages/AdminDashboard.jsx'))
+const AdminLogin = lazy(() => import('../pages/AdminLogin.jsx'))
+const AdminServices = lazy(() => import('../pages/AdminServices.jsx'))
+const AdminStaffFormEdit = lazy(() => import('../pages/AdminStaffFormEdit.jsx'))
+const AdminStaffForm = lazy(() => import('../pages/AdminStaffForm.jsx'))
+const AdminStaff = lazy(() => import('../pages/AdminStaff.jsx'))
+const PackageForm = lazy(() => import('../pages/PackageForm.jsx'))
+const ServiceForm = lazy(() => import('../pages/ServiceForm.jsx'))
+const AddPetsMenu = lazy(() => import('../pages/AddPetsMenu.jsx'))
+const AppointmentsMenu = lazy(() => import('../pages/AppointmentsMenu.jsx'))
+const BookingSummary = lazy(() => import('../pages/BookingSummary.jsx'))
+const Booking = lazy(() => import('../pages/Booking.jsx'))
+const DashboardDev = lazy(() => import('../pages/DashboardDev.jsx'))
+const DateBooking = lazy(() => import('../pages/DateBooking.jsx'))
+const LoyalMembership = lazy(() => import('../pages/LoyalMembership.jsx'))
+const About = lazy(() => import('../pages/About.jsx'))
+const Appointment = lazy(() => import('../pages/Appointment.jsx'))
+const Home = lazy(() => import('../pages/Home.jsx'))
+const Login = lazy(() => import('../pages/Login.jsx'))
+const Registration = lazy(() => import('../pages/Registration.jsx'))
+const Service = lazy(() => import('../pages/Service.jsx'))
+const StaffDashboard = lazy(() => import('../pages/StaffDashboard.jsx'))
+const StaffInfo = lazy(() => import('../pages/StaffInfo.jsx'))
+
+export const routes = [
+  { path: '/admin/admin-appointment.html', Component: AdminAppointment },
+  { path: '/admin/admin-calendar.html', Component: AdminCalendar },
+  { path: '/admin/admin-dashboard.html', Component: AdminDashboard },
+  { path: '/admin/admin-login.html', Component: AdminLogin },
+  { path: '/admin/admin-services.html', Component: AdminServices },
+  { path: '/admin/admin-staff-form-edit.html', Component: AdminStaffFormEdit },
+  { path: '/admin/admin-staff-form.html', Component: AdminStaffForm },
+  { path: '/admin/admin-staff.html', Component: AdminStaff },
+  { path: '/admin/package-form-edit.html', Component: PackageForm },
+  { path: '/admin/package-form.html', Component: PackageForm },
+  { path: '/admin/service-form-edit.html', Component: ServiceForm },
+  { path: '/admin/service-form.html', Component: ServiceForm },
+  { path: '/customer/add-pets-menu.html', Component: AddPetsMenu },
+  { path: '/customer/appointments-menu.html', Component: AppointmentsMenu },
+  { path: '/customer/booking-summary.html', Component: BookingSummary },
+  { path: '/customer/booking.html', Component: Booking },
+  { path: '/customer/dashboard-dev.html', Component: DashboardDev },
+  { path: '/customer/date-booking.html', Component: DateBooking },
+  { path: '/customer/loyal-membership.html', Component: LoyalMembership },
+  { path: '/about.html', Component: About },
+  { path: '/appointment.html', Component: Appointment },
+  { path: '/index.html', Component: Home },
+  { path: '/login.html', Component: Login },
+  { path: '/registration.html', Component: Registration },
+  { path: '/service.html', Component: Service },
+  { path: '/staff-dashboard.html', Component: StaffDashboard },
+  { path: '/staff-info.html', Component: StaffInfo },
+  { path: '/', Component: Home },
+  { path: '/admin', Component: AdminLogin },
+]

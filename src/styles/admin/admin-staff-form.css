@@ -1,0 +1,370 @@
+@import url("../styles.css");
+
+/* ===================================================
+   PAGE LAYOUT
+=================================================== */
+
+.dashboard-layout{
+    width:min(1100px,92%);
+    margin:50px auto 70px;
+}
+
+.content-panel{
+    background:#FFFFFF;
+    border-radius:25px;
+    box-shadow:0 15px 40px rgba(74,35,40,.08);
+    overflow:hidden;
+}
+
+.content-wrapper{
+    padding:40px;
+}
+
+/* ===================================================
+   HEADER
+=================================================== */
+
+.content-panel .dashboard-header{
+    background:none;
+    box-shadow:none;
+    padding:0;
+}
+
+.dashboard-header h1{
+    font-size:40px;
+    color:#4A2328;
+    margin-bottom:12px;
+    font-weight:700;
+}
+
+.dashboard-header p{
+    font-size:17px;
+    color:#6B4B4B;
+    line-height:1.7;
+    max-width:700px;
+}
+
+.content-wrapper hr{
+    border:none;
+    height:1px;
+    background:#ECECEC;
+    margin:30px 0 35px;
+}
+
+/* ===================================================
+   FORM
+=================================================== */
+
+#staffForm{
+    display:flex;
+    flex-direction:column;
+    gap:24px;
+}
+
+.form-row{
+    display:grid;
+    gap:22px;
+}
+
+.two-columns{
+    grid-template-columns:repeat(2,1fr);
+}
+
+.four-columns{
+    grid-template-columns:
+        1fr
+        1.2fr
+        .8fr
+        1fr;
+}
+
+/* ===================================================
+   INPUT GROUPS
+=================================================== */
+
+.input-group{
+    display:flex;
+    flex-direction:column;
+}
+
+.input-group label{
+    font-size:15px;
+    font-weight:600;
+    color:#4A2328;
+    margin-bottom:8px;
+}
+
+.input-group input,
+.input-group select,
+.input-group textarea{
+    width:100%;
+    box-sizing:border-box;
+
+    padding:15px 18px;
+
+    border:1px solid #E8DDD2;
+    border-radius:12px;
+
+    background:#FAFAFA;
+
+    color:#4A2328;
+    font-size:15px;
+    font-family:inherit;
+
+    transition:.25s;
+}
+
+.input-group input::placeholder,
+.input-group textarea::placeholder{
+    color:#A59A91;
+}
+
+.input-group input:focus,
+.input-group select:focus,
+.input-group textarea:focus{
+    outline:none;
+    background:#FFFFFF;
+    border-color:#F5AC53;
+    box-shadow:0 0 0 4px rgba(245,172,83,.18);
+}
+
+.input-group textarea{
+    resize:vertical;
+    min-height:140px;
+}
+
+.input-group input[type="file"]{
+    border:2px dashed #D8D8D8;
+    background:#FFFDF8;
+    cursor:pointer;
+}
+
+.input-group input[type="file"]:hover{
+    border-color:#F5AC53;
+}
+
+/* ===================================================
+   ERROR
+=================================================== */
+
+.form-error{
+    color:#C0392B;
+    font-size:14px;
+    margin-top:-10px;
+}
+
+/* ===================================================
+   AVAILABILITY
+=================================================== */
+
+.availability-section{
+    margin-top:10px;
+}
+
+.availability-section h2{
+    font-size:22px;
+    color:#4A2328;
+    margin-bottom:8px;
+    font-weight:700;
+}
+
+.availability-note{
+    color:#6B4B4B;
+    font-size:14px;
+    margin-bottom:20px;
+}
+
+.availability-table{
+    border:1px solid #ECE3D8;
+    border-radius:14px;
+    overflow:hidden;
+    background:#FFFFFF;
+}
+
+.availability-header,
+.availability-row{
+    display:grid;
+    grid-template-columns:
+        1.5fr
+        .8fr
+        1.2fr
+        1.2fr;
+
+    align-items:center;
+    gap:15px;
+
+    padding:14px 20px;
+}
+
+.availability-header{
+    background:#F9F5F1;
+    color:#4A2328;
+    font-weight:700;
+    font-size:14px;
+    border-bottom:1px solid #ECE3D8;
+}
+
+.availability-row{
+    border-bottom:1px solid #F3ECE5;
+}
+
+.availability-row:last-child{
+    border-bottom:none;
+}
+
+.availability-row span{
+    color:#4A2328;
+    font-weight:600;
+}
+
+.availability-row input[type="checkbox"]{
+    width:20px;
+    height:20px;
+    accent-color:var(--gold);
+    cursor:pointer;
+    justify-self:center;
+}
+
+.availability-row input[type="time"]{
+    width:100%;
+    box-sizing:border-box;
+
+    padding:11px 14px;
+
+    border:1px solid #E8DDD2;
+    border-radius:10px;
+
+    background:#FAFAFA;
+
+    font-family:inherit;
+    font-size:14px;
+
+    color:#4A2328;
+
+    transition:.2s;
+}
+
+.availability-row input[type="time"]:focus{
+    outline:none;
+    border-color:#F5AC53;
+    background:#FFFFFF;
+    box-shadow:0 0 0 4px rgba(245,172,83,.18);
+}
+
+.availability-row:hover{
+    background:#FFFDF8;
+}
+
+/* ===================================================
+   BUTTONS
+=================================================== */
+
+.panel-buttons{
+    display:flex;
+    justify-content:flex-end;
+    gap:15px;
+    margin-top:10px;
+}
+
+.main-btn,
+.outline-btn{
+    display:inline-flex;
+    justify-content:center;
+    align-items:center;
+
+    min-width:180px;
+
+    padding:14px 30px;
+
+    border-radius:12px;
+
+    font-size:15px;
+    font-weight:700;
+
+    font-family:inherit;
+
+    cursor:pointer;
+
+    transition:.25s;
+
+    text-decoration:none;
+}
+
+.main-btn{
+    background:var(--gold);
+    color:var(--pine);
+    border:none;
+}
+
+.main-btn:hover{
+    background:var(--gold-deep);
+    transform:translateY(-2px);
+    box-shadow:0 10px 20px rgba(232,172,61,.30);
+}
+
+.main-btn:disabled{
+    opacity:.6;
+    cursor:not-allowed;
+    transform:none;
+    box-shadow:none;
+}
+
+.outline-btn{
+    background:transparent;
+    color:var(--clay);
+    border:2px solid var(--clay);
+}
+
+.outline-btn:hover{
+    background:var(--clay);
+    color:var(--cream);
+    transform:translateY(-2px);
+}
+
+/* ===================================================
+   MOBILE
+=================================================== */
+
+@media (max-width:900px){
+
+    .dashboard-layout{
+        width:95%;
+    }
+
+    .content-wrapper{
+        padding:30px;
+    }
+
+    .dashboard-header h1{
+        font-size:32px;
+    }
+
+    .dashboard-header p{
+        font-size:15px;
+    }
+
+    .four-columns{
+        grid-template-columns:repeat(2,1fr);
+    }
+}
+
+@media (max-width:650px){
+
+    .content-wrapper{
+        padding:25px;
+    }
+
+    .two-columns,
+    .four-columns{
+        grid-template-columns:1fr;
+    }
+
+    .panel-buttons{
+        flex-direction:column-reverse;
+    }
+
+    .main-btn,
+    .outline-btn{
+        width:100%;
+    }
+}
