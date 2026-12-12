@@ -8,14 +8,12 @@ export default function HomeAbout() {
         <img src={photo} alt="Pet featured by Pawlendar" />
       </div>
       <div>
-        <span className="label">
-          About Pawlendar
-        </span>
-        <h2>
-          Built to keep grooming day stress-free
-        </h2>
+        <span className="label">About Pawlendar</span>
+        <h2>Built to keep grooming day stress-free</h2>
         <p>
-          Pawlendar is a pet grooming scheduler designed to help pet owners manage their pets' grooming needs. From pet profiles to appointments, Pawlendar keeps everything organized and easy to access for our furbabies and parents.
+          Pawlendar is a pet grooming scheduler designed to help pet owners manage their pets'
+          grooming needs. From pet profiles to appointments, Pawlendar keeps everything organized
+          and easy to access for our furbabies and parents.
         </p>
         <Link className="btn-primary" to="/about.html">
           Explore More

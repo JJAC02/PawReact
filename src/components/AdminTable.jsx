@@ -10,10 +10,26 @@ export function TableRow({ values, actions, id, highlight = false }) {
     return () => window.clearTimeout(timeout)
   }, [highlight])
 
-  return <tr id={id} ref={row} className={highlighted ? 'highlight-row' : undefined}>{values.map((value, index) => <td key={index}>{value}</td>)}{actions && <td><div className="action-buttons">{actions}</div></td>}</tr>
+  return (
+    <tr id={id} ref={row} className={highlighted ? 'highlight-row' : undefined}>
+      {values.map((value, index) => (
+        <td key={index}>{value}</td>
+      ))}
+      {actions && (
+        <td>
+          <div className="action-buttons">{actions}</div>
+        </td>
+      )}
+    </tr>
+  )
 }
 
 export function EmptyRow({ columns, resource }) {
-  return <tr><td colSpan={columns}>{resource.error?.message || (resource.loading ? 'Loading...' : 'No records found.')}</td></tr>
+  return (
+    <tr>
+      <td colSpan={columns}>
+        {resource.error?.message || (resource.loading ? 'Loading...' : 'No records found.')}
+      </td>
+    </tr>
+  )
 }
-

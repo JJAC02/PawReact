@@ -5,14 +5,11 @@ export default function StaffInfoYourPetDeservesASection() {
     <section className="section paws-bg">
       <div className="staff-ad">
         <div className="staff-ad-content">
-          <p className="label">
-            Join the Pawlendar Family
-          </p>
-          <h2>
-            Your pet deserves a spa day.
-          </h2>
+          <p className="label">Join the Pawlendar Family</p>
+          <h2>Your pet deserves a spa day.</h2>
           <p>
-             Book with our trusted professional groomers and enjoy stress-free appointments, personalized care, and premium grooming services your furry friend will love. 
+            Book with our trusted professional groomers and enjoy stress-free appointments,
+            personalized care, and premium grooming services your furry friend will love.
           </p>
           <div className="staff-ad-buttons">
             <Link to="/appointment.html" className="btn-gold">

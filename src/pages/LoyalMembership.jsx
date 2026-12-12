@@ -7,16 +7,20 @@ import LoyalMembershipTheMoreYouVisitSection from '../components/LoyalMembership
 import LoyalMembershipYourPetSNextSection from '../components/LoyalMembershipYourPetSNextSection.jsx'
 
 const stylesheets = [
-  "https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700;800&display=swap",
+  'https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700;800&display=swap',
   '../styles/styles.css',
   '../styles/customer/loyal-membership.css',
-  "https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css",
+  'https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css',
   '../styles/navbar.css',
   '../styles/public/footer.css',
 ]
 
 export default function LoyalMembership() {
-  const bindings = { discount: { children: "10% off" }, "next-level": { children: "Next tier: Gold" }, "progress-text": { children: "67%" } }
+  const bindings = {
+    discount: { children: '10% off' },
+    'next-level': { children: 'Next tier: Gold' },
+    'progress-text': { children: '67%' },
+  }
   return (
     <PageDocument title="Pawlendar | Loyalty Rewards" stylesheets={stylesheets}>
       <header className="navbar">
@@ -27,26 +31,16 @@ export default function LoyalMembership() {
             <circle cx="15" cy="6.5" r="3" fill="var(--clay)" />
             <circle cx="21.5" cy="9.5" r="3" fill="var(--clay)" />
           </svg>
-          <span>
-            Pawlendar
-          </span>
+          <span>Pawlendar</span>
         </Link>
         <nav className="nav-list">
-          <Link to="/index.html">
-            Home
-          </Link>
+          <Link to="/index.html">Home</Link>
           <Link to="/about.html" className="active">
             About
           </Link>
-          <Link to="/service.html">
-            Services
-          </Link>
-          <Link to="/staff-info.html">
-            Staff
-          </Link>
-          <Link to="/appointment.html">
-            Appointments
-          </Link>
+          <Link to="/service.html">Services</Link>
+          <Link to="/staff-info.html">Staff</Link>
+          <Link to="/appointment.html">Appointments</Link>
         </nav>
         <div className="nav-auth">
           <Link to="/login.html" className="btn-ghost-small">
@@ -63,7 +57,9 @@ export default function LoyalMembership() {
         <LoyalMembershipTheMoreYouVisitSection bindings={bindings} />
         <LoyalMembershipYourPetSNextSection bindings={bindings} />
       </main>
-      <div id="footer"><Footer /></div>
+      <div id="footer">
+        <Footer />
+      </div>
     </PageDocument>
   )
 }

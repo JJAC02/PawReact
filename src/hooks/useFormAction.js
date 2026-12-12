@@ -2,7 +2,7 @@ import { useRef } from 'react'
 
 export function useFormAction(action) {
   const pending = useRef(false)
-  return async event => {
+  return async (event) => {
     event.preventDefault()
     if (pending.current) return
     const fields = Object.fromEntries(new FormData(event.currentTarget))
@@ -16,4 +16,3 @@ export function useFormAction(action) {
     }
   }
 }
-

@@ -9,7 +9,7 @@ import PageDocument from '../layouts/PageDocument.jsx'
 
 const stylesheets = [
   '../styles/public/index.css',
-  "https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Work+Sans:wght@400;500;600&family=Space+Mono:wght@400;700&display=swap",
+  'https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Work+Sans:wght@400;500;600&family=Space+Mono:wght@400;700&display=swap',
   '../styles/public/footer.css',
 ]
 
@@ -23,7 +23,9 @@ export default function Home() {
         <HomeAbout />
         <HomeBookingSteps />
         <HomeManagement />
-        <div id="footer"><Footer /></div>
+        <div id="footer">
+          <Footer />
+        </div>
       </main>
     </PageDocument>
   )

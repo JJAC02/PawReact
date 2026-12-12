@@ -10,7 +10,9 @@ export async function request(path, { method = 'GET', body, signal, authenticate
   if (authenticated) headers.Authorization = `Bearer ${localStorage.getItem('token') || ''}`
 
   const response = await fetch(apiOrigin + path, {
-    method, headers, signal,
+    method,
+    headers,
+    signal,
     body: body === undefined ? undefined : JSON.stringify(body),
   })
   const data = await response.json().catch(() => null)
@@ -21,4 +23,3 @@ export async function request(path, { method = 'GET', body, signal, authenticate
   }
   return data
 }
-

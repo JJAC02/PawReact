@@ -11,10 +11,10 @@ export function useResource(path, authenticated = false, revision = 0) {
     if (!path) return
     const controller = new AbortController()
     request(path, { authenticated, signal: controller.signal }).then(
-      data => {
+      (data) => {
         if (!controller.signal.aborted) setResult({ path, revision, data })
       },
-      error => {
+      (error) => {
         if (controller.signal.aborted) return
         if (authenticated && [401, 403].includes(error.status)) {
           clearSession()
@@ -29,4 +29,3 @@ export function useResource(path, authenticated = false, revision = 0) {
   if (!path) return {}
   return result.path === path && result.revision === revision ? result : { loading: true }
 }
-

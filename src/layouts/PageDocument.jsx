@@ -1,7 +1,11 @@
 import { useLayoutEffect } from 'react'
 import { useLocation } from 'react-router-dom'
 
-const localStyles = import.meta.glob('../styles/**/*.css', { eager: true, query: '?inline', import: 'default' })
+const localStyles = import.meta.glob('../styles/**/*.css', {
+  eager: true,
+  query: '?inline',
+  import: 'default',
+})
 
 export default function PageDocument({ title, stylesheets, bodyAttributes, children }) {
   const { pathname } = useLocation()
@@ -16,7 +20,9 @@ export default function PageDocument({ title, stylesheets, bodyAttributes, child
 
   useLayoutEffect(() => {
     window.scrollTo(0, 0)
-    if (!['/login.html', '/registration.html', '/admin/admin-login.html', '/admin'].includes(pathname)) {
+    if (
+      !['/login.html', '/registration.html', '/admin/admin-login.html', '/admin'].includes(pathname)
+    ) {
       sessionStorage.setItem('lastPage', pathname + window.location.search)
     }
   }, [pathname])
@@ -24,11 +30,14 @@ export default function PageDocument({ title, stylesheets, bodyAttributes, child
   return (
     <>
       <title>{title}</title>
-      {stylesheets.map(sheet => localStyles[sheet]
-        ? <style key={sheet}>{localStyles[sheet]}</style>
-        : <link key={sheet} rel="stylesheet" href={sheet} />)}
+      {stylesheets.map((sheet) =>
+        localStyles[sheet] ? (
+          <style key={sheet}>{localStyles[sheet]}</style>
+        ) : (
+          <link key={sheet} rel="stylesheet" href={sheet} />
+        ),
+      )}
       {children}
     </>
   )
 }
-

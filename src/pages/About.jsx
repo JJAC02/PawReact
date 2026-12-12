@@ -8,7 +8,7 @@ import AboutOurCoreValuesSection from '../components/AboutOurCoreValuesSection.j
 const stylesheets = [
   '../styles/public/index.css',
   '../styles/public/about.css',
-  "https://fonts.googleapis.com/css2?family=Fraunces:wght@500;600;700&family=Work+Sans:wght@400;500;600&family=Space+Mono:wght@400;700&display=swap",
+  'https://fonts.googleapis.com/css2?family=Fraunces:wght@500;600;700&family=Work+Sans:wght@400;500;600&family=Space+Mono:wght@400;700&display=swap',
   '../styles/public/footer.css',
 ]
 
@@ -21,7 +21,9 @@ export default function About() {
         <AboutHowPawlendarStartedSection />
         <AboutOurCoreValuesSection />
       </main>
-      <div id="footer"><Footer /></div>
+      <div id="footer">
+        <Footer />
+      </div>
     </PageDocument>
   )
 }

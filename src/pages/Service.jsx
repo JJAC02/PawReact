@@ -8,8 +8,8 @@ import ServiceBuildYourOwnGroomingSection from '../components/ServiceBuildYourOw
 const stylesheets = [
   '../styles/public/index.css',
   '../styles/public/service.css',
-  "https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap",
-  "https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css",
+  'https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap',
+  'https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css',
   '../styles/public/footer.css',
 ]
 
@@ -22,7 +22,9 @@ export default function Service() {
         <ServiceChooseThePerfectPackageSection />
         <ServiceBuildYourOwnGroomingSection />
       </main>
-      <div id="footer"><Footer /></div>
+      <div id="footer">
+        <Footer />
+      </div>
     </PageDocument>
   )
 }

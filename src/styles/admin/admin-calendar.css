@@ -1,281 +1,214 @@
-@import url("../styles.css");
-
+@import url('../styles.css');
 
 /* ==============================
    CALENDAR CONTAINER
    ============================== */
 
 .calendar-container {
+  width: 92%;
+  max-width: 1400px;
+  min-width: 900px;
 
-    width: 92%;
-    max-width: 1400px;
-    min-width: 900px;
+  margin: 60px auto;
 
-    margin: 60px auto;
+  background: white;
 
-    background: white;
+  padding: 40px;
 
-    padding: 40px;
+  border-radius: 30px;
 
-    border-radius: 30px;
+  box-shadow: 0 12px 30px rgba(74, 35, 40, 0.08);
 
-    box-shadow:
-        0 12px 30px rgba(74,35,40,0.08);
+  box-sizing: border-box;
 
-    box-sizing: border-box;
-
-
-    /* Override old calendar grid from styles.css */
-    display: block !important;
-    grid-template-columns: none !important;
-    gap: 0 !important;
-
+  /* Override old calendar grid from styles.css */
+  display: block !important;
+  grid-template-columns: none !important;
+  gap: 0 !important;
 }
-
-
 
 /* ==============================
    TITLE
    ============================== */
 
 .calendar-container h2 {
+  text-align: center;
 
-    text-align: center;
+  color: #4a2328;
 
-    color: #4A2328;
+  font-size: 32px;
 
-    font-size: 32px;
-
-    margin-bottom: 35px;
-
+  margin-bottom: 35px;
 }
-
-
 
 /* ==============================
    FULLCALENDAR WRAPPER
    ============================== */
 
 #calendar {
+  width: 100% !important;
 
-    width: 100% !important;
-
-    min-height: 700px;
-
+  min-height: 700px;
 }
-
-
 
 /* ==============================
    FULLCALENDAR BASE
    ============================== */
 
 .fc {
+  width: 100% !important;
 
-    width: 100% !important;
-
-    font-family: "Fraunces", serif;
-
+  font-family: 'Fraunces', serif;
 }
-
-
 
 /* ==============================
    TOOLBAR
    ============================== */
 
 .fc-toolbar {
-
-    margin-bottom: 25px;
-
+  margin-bottom: 25px;
 }
-
-
 
 .fc-toolbar-title {
+  color: #4a2328;
 
-    color: #4A2328;
-
-    font-size: 26px !important;
-
+  font-size: 26px !important;
 }
-
-
 
 /* ==============================
    BUTTONS
    ============================== */
 
 .fc-button {
+  background: #f5ac53 !important;
 
-    background: #F5AC53 !important;
+  border: none !important;
 
-    border: none !important;
+  color: #4a2328 !important;
 
-    color: #4A2328 !important;
+  border-radius: 12px !important;
 
-    border-radius: 12px !important;
-
-    font-weight: 600 !important;
-
+  font-weight: 600 !important;
 }
-
-
 
 .fc-button:hover {
-
-    background: #E0943A !important;
-
+  background: #e0943a !important;
 }
-
-
 
 /* ==============================
    DAY NUMBERS
    ============================== */
 
 .fc-daygrid-day-number {
+  color: #4a2328;
 
-    color: #4A2328;
-
-    font-weight: 600;
-
+  font-weight: 600;
 }
-
-
 
 /* ==============================
    DAY HEADER
    ============================== */
 
 .fc-col-header-cell {
-
-    background: #FFF4D2;
-
+  background: #fff4d2;
 }
-
-
 
 /* ==============================
    EVENTS
    ============================== */
 
 .fc-event {
+  background: #f5ac53;
 
-    background: #F5AC53;
+  border: none;
 
-    border: none;
+  border-radius: 10px;
 
-    border-radius: 10px;
+  padding: 5px;
 
-    padding: 5px;
-
-    font-weight: 600;
-
+  font-weight: 600;
 }
-
-
 
 .fc-event:hover {
+  cursor: pointer;
 
-    cursor: pointer;
-
-    transform: scale(1.02);
-
+  transform: scale(1.02);
 }
 
-.modal{
+.modal {
+  position: fixed;
 
-    position:fixed;
+  inset: 0;
 
-    inset:0;
+  display: none;
 
-    display:none;
+  justify-content: center;
 
-    justify-content:center;
+  align-items: center;
 
-    align-items:center;
+  background: rgba(0, 0, 0, 0.45);
 
-    background:rgba(0,0,0,.45);
-
-    z-index:999;
-
+  z-index: 999;
 }
 
-.modal.show{
-
-    display:flex;
-
+.modal.show {
+  display: flex;
 }
 
-.modal-card{
+.modal-card {
+  width: 420px;
 
-    width:420px;
+  background: white;
 
-    background:white;
+  border-radius: 25px;
 
-    border-radius:25px;
+  padding: 35px;
 
-    padding:35px;
+  position: relative;
 
-    position:relative;
-
-    box-shadow:0 20px 50px rgba(0,0,0,.2);
-
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.2);
 }
 
-#closeModal{
+#closeModal {
+  position: absolute;
 
-    position:absolute;
+  top: 15px;
 
-    top:15px;
+  right: 20px;
 
-    right:20px;
+  cursor: pointer;
 
-    cursor:pointer;
-
-    font-size:28px;
-
+  font-size: 28px;
 }
 
-.detail{
-
-    margin:20px 0;
-
+.detail {
+  margin: 20px 0;
 }
 
-.detail strong{
+.detail strong {
+  display: block;
 
-    display:block;
+  margin-bottom: 5px;
 
-    margin-bottom:5px;
-
-    color:#4A2328;
-
+  color: #4a2328;
 }
 
-#manageBtn{
+#manageBtn {
+  width: 100%;
 
-    width:100%;
-
-    margin-top:20px;
-
+  margin-top: 20px;
 }
 
 /* ==============================
    RESPONSIVE
    ============================== */
 
-@media(max-width:950px){
+@media (max-width: 950px) {
+  .calendar-container {
+    width: 95%;
 
-    .calendar-container {
+    min-width: 0;
 
-        width:95%;
-
-        min-width:0;
-
-        padding:25px;
-
-    }
-
+    padding: 25px;
+  }
 }
