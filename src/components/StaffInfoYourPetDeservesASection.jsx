@@ -12,10 +12,10 @@ export default function StaffInfoYourPetDeservesASection() {
             personalized care, and premium grooming services your furry friend will love.
           </p>
           <div className="staff-ad-buttons">
-            <Link to="/appointment.html" className="btn-gold">
+            <Link to="/appointment" className="btn-gold">
               Book an Appointment
             </Link>
-            <Link to="/service.html" className="btn-ghost-small">
+            <Link to="/services" className="btn-ghost-small">
               View Services
             </Link>
           </div>

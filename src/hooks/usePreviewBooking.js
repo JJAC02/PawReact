@@ -56,7 +56,7 @@ export function useDateBooking() {
           time,
           notes: fields.get('serviceNotes') || '',
         })
-        navigate('/customer/booking-summary.html?' + search)
+        navigate('/customer/booking/summary?' + search)
       },
     },
   }
@@ -78,7 +78,7 @@ export function useBookingSummary() {
     confirmBookingBtn: {
       onClick: () => {
         window.alert('Appointment confirmed! Thank you for booking with Pawlendar.')
-        navigate('/customer/appointments-menu.html')
+        navigate('/customer/appointments')
       },
     },
   }

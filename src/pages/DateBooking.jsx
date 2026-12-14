@@ -18,7 +18,7 @@ export default function DateBooking() {
       bodyAttributes={{ class: 'booking-time-page' }}
     >
       <header className="navbar">
-        <Link to="/index.html" className="brand brand-dark">
+        <Link to="/" className="brand brand-dark">
           <svg width="30" height="30" viewBox="0 0 30 30" fill="none">
             <ellipse cx="15" cy="18" rx="6.5" ry="5.5" fill="var(--clay)" />
             <circle cx="8.5" cy="9.5" r="3" fill="var(--clay)" />
@@ -28,19 +28,19 @@ export default function DateBooking() {
           <span>Pawlendar</span>
         </Link>
         <nav className="nav-list">
-          <Link to="/index.html">Home</Link>
-          <Link to="/about.html" className="active">
+          <Link to="/">Home</Link>
+          <Link to="/about" className="active">
             About
           </Link>
-          <Link to="/service.html">Services</Link>
-          <Link to="/staff-info.html">Staff</Link>
-          <Link to="/appointment.html">Appointments</Link>
+          <Link to="/services">Services</Link>
+          <Link to="/staff">Staff</Link>
+          <Link to="/appointment">Appointments</Link>
         </nav>
         <div className="nav-auth">
-          <Link to="/login.html" className="btn-ghost-small">
+          <Link to="/login" className="btn-ghost-small">
             Login
           </Link>
-          <Link to="/registration.html" className="btn-gold">
+          <Link to="/register" className="btn-gold">
             Sign Up
           </Link>
         </div>

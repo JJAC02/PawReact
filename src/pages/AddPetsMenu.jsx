@@ -140,7 +140,7 @@ export default function AddPetsMenu() {
                 />
               </div>
               <div className="panel-buttons">
-                <Link to="/customer/dashboard-dev.html" className="outline-btn">
+                <Link to="/customer/dashboard" className="outline-btn">
                   Cancel
                 </Link>
                 <button type="submit" className="main-btn">

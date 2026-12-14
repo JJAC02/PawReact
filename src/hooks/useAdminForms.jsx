@@ -64,7 +64,7 @@ export function useServiceForm(page) {
       duration_minutes: Number(fields.duration_minutes),
     })
     window.alert(data.message || 'Service saved.')
-    navigate('/admin/admin-services.html')
+    navigate('/admin/services')
   })
   return { ...session, ...editor.bindings, serviceForm: { onSubmit } }
 }
@@ -97,7 +97,7 @@ export function usePackageForm(page) {
       service_ids: selected.map(Number),
     })
     window.alert(data.message || 'Package saved.')
-    navigate('/admin/admin-services.html')
+    navigate('/admin/services')
   })
   return {
     ...session,
@@ -178,7 +178,7 @@ export function useGroomerForm(page) {
     const groomer = Object.fromEntries(groomerFields.map((field) => [field, fields[field].trim()]))
     const result = await editor.save({ ...groomer, availability })
     window.alert(result.message || 'Groomer saved.')
-    navigate('/admin/admin-staff.html')
+    navigate('/admin/staff')
   })
   return {
     ...session,

@@ -13,7 +13,7 @@ export function Pets() {
         <Link
           className="pet-card"
           key={pet.pet_id}
-          to={`/customer/booking.html?pet_id=${pet.pet_id}`}
+          to={`/customer/booking?pet_id=${pet.pet_id}`}
         >
           <img src={pet.photo_url || avatar} alt="" />
           <h4>{pet.pet_name}</h4>

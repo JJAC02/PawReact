@@ -53,7 +53,7 @@ const configuration = {
     path: '/api/services',
     all: '/admin/all',
     key: 'service_id',
-    url: 'service-form-edit',
+    url: 'services/edit',
     values: (item) => [
       item.service_id,
       item.service_name,
@@ -68,7 +68,7 @@ const configuration = {
     path: '/api/packages',
     all: '/admin/all',
     key: 'package_id',
-    url: 'package-form-edit',
+    url: 'packages/edit',
     values: (item) => [
       item.package_id,
       item.package_name,
@@ -82,7 +82,7 @@ const configuration = {
     path: '/api/admin/groomers',
     all: '/all',
     key: 'staff_id',
-    url: 'admin-staff-form-edit',
+    url: 'staff/edit',
     values: (item) => [
       item.staff_id,
       fullName(item),
@@ -122,7 +122,7 @@ function useCatalogTable(type, search = '', view) {
                 </button>
               )}
               {!restore && (
-                <Link className="edit-btn" to={`/admin/${config.url}.html?id=${id}`}>
+                <Link className="edit-btn" to={`/admin/${config.url}?id=${id}`}>
                   Edit
                 </Link>
               )}

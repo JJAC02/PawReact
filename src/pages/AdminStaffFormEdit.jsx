@@ -20,7 +20,7 @@ export default function AdminStaffFormEdit() {
     >
       <div id="app" style={{ display: 'none' }} {...bindings.app}>
         <header className="navbar">
-          <Link to="/admin/admin-dashboard.html" className="brand brand-dark">
+          <Link to="/admin/dashboard" className="brand brand-dark">
             <svg width="30" height="30" viewBox="0 0 30 30" fill="none">
               <ellipse cx="15" cy="18" rx="6.5" ry="5.5" fill="var(--clay)" />
               <circle cx="8.5" cy="9.5" r="3" fill="var(--clay)" />
@@ -141,7 +141,7 @@ export default function AdminStaffFormEdit() {
                   </div>
                 </div>
                 <div className="panel-buttons">
-                  <Link to="/admin/admin-staff.html" className="outline-btn">
+                  <Link to="/admin/staff" className="outline-btn">
                     Cancel
                   </Link>
                   <button type="submit" className="main-btn">

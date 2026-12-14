@@ -4,23 +4,23 @@ import { useResource } from '../hooks/useResource'
 import { clearSession } from '../utils/api'
 
 const publicLinks = [
-  ['Home', '/index.html'],
-  ['About', '/about.html'],
-  ['Services', '/service.html'],
-  ['Staff', '/staff-info.html'],
-  ['Appointments', '/appointment.html'],
+  ['Home', '/'],
+  ['About', '/about'],
+  ['Services', '/services'],
+  ['Staff', '/staff'],
+  ['Appointments', '/appointment'],
 ]
 const customerLinks = [
-  ['Overview', '/customer/dashboard-dev.html', 'fa-house'],
-  ['Pets', '/customer/add-pets-menu.html', 'fa-paw'],
-  ['Appointments', '/customer/appointments-menu.html', 'fa-calendar-days'],
+  ['Overview', '/customer/dashboard', 'fa-house'],
+  ['Pets', '/customer/pets', 'fa-paw'],
+  ['Appointments', '/customer/appointments', 'fa-calendar-days'],
 ]
 
 export function PublicNavigation() {
   const { pathname } = useLocation()
   return (
     <header className="navbar">
-      <Link to="/index.html" className="brand brand-dark">
+      <Link to="/" className="brand brand-dark">
         <svg width="30" height="30" viewBox="0 0 30 30" fill="var(--clay)" aria-hidden="true">
           <ellipse cx="15" cy="18" rx="6.5" ry="5.5" />
           <circle cx="8.5" cy="9.5" r="3" />
@@ -34,17 +34,18 @@ export function PublicNavigation() {
           <NavLink
             key={to}
             to={to}
-            className={pathname === '/' && label === 'Home' ? 'active' : undefined}
+            end={to === '/'}
+            className={({ isActive }) => isActive ? 'active' : undefined}
           >
             {label}
           </NavLink>
         ))}
       </nav>
       <div className="nav-auth">
-        <Link to="/login.html" className="btn-ghost-small">
+        <Link to="/login" className="btn-ghost-small">
           Login
         </Link>
-        <Link to="/registration.html" className="btn-gold">
+        <Link to="/register" className="btn-gold">
           Sign Up
         </Link>
       </div>
@@ -94,14 +95,14 @@ export function CustomerSidebar() {
           </NavLink>
         ))}
         <a
-          href="/login.html"
+          href="/login"
           id="logoutBtn"
           className="nav-item logout"
           onClick={(event) => {
             event.preventDefault()
             if (!window.confirm('Are you sure you want to log out?')) return
             clearSession()
-            navigate('/login.html', { replace: true })
+            navigate('/login', { replace: true })
           }}
         >
           <div className="nav-icon">
@@ -115,11 +116,11 @@ export function CustomerSidebar() {
 }
 
 const adminLinks = [
-  ['Dashboard', '/admin/admin-dashboard.html'],
-  ['Appointments', '/admin/admin-appointment.html'],
-  ['Calendar', '/admin/admin-calendar.html'],
-  ['Services', '/admin/admin-services.html'],
-  ['Staff', '/admin/admin-staff.html'],
+  ['Dashboard', '/admin/dashboard'],
+  ['Appointments', '/admin/appointments'],
+  ['Calendar', '/admin/calendar'],
+  ['Services', '/admin/services'],
+  ['Staff', '/admin/staff'],
 ]
 
 export function AdminNavigation() {
@@ -130,11 +131,16 @@ export function AdminNavigation() {
         <NavLink
           key={to}
           to={to}
-          className={
-            (label === 'Services' && /\/(?:service|package)-form/.test(pathname)) ||
-            (label === 'Staff' && pathname.includes('/admin-staff-form'))
-              ? 'active'
-              : undefined
+          className={({ isActive }) =>
+            ` ${isActive ? 'active' : ''}${
+              (label === 'Services' && (
+                pathname.includes('/admin/services/') ||
+                pathname.includes('/admin/packages/')
+              )) ||
+              (label === 'Staff' && pathname.includes('/admin/staff/'))
+                ? ' active'
+                : ''
+            }`
           }
         >
           {label}

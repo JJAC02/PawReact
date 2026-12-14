@@ -151,21 +151,70 @@
 .staff-table td:last-child {
   white-space: nowrap;
 }
-.staff-table button {
+.staff-table button,
+.staff-table a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: 8px;
+  text-decoration: none;
+  box-sizing: border-box;
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 20px;
+  height: 40px;
+  padding: 10px 18px;
+}
+
+.staff-table .view-btn {
+  background: #fff0c8;
+  color: #a56c00;
   border: none;
-  cursor: pointer;
   padding: 10px 18px;
   border-radius: 12px;
+  cursor: pointer;
   font-weight: 600;
-  margin-right: 8px;
-  transition: 0.25s;
 }
 
-.staff-table button:hover {
+.staff-table .view-btn:hover {
+  background: #ffe5a3;
+}
+
+.staff-table .edit-btn {
+  background: #c1ebe9;
+  color: #235857;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 12px;
+  cursor: pointer;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.staff-table .edit-btn:hover {
+  background: #a8ddda;
+}
+
+.staff-table .delete-btn {
+  background: #ffe0e0;
+  color: #a02828;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 12px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.staff-table .delete-btn:hover {
+  background: #ffcaca;
+}
+
+/* .staff-table button:hover {
   transform: translateY(-2px);
-}
+} */
 
-.staff-table button:nth-child(1) {
+/* .staff-table button:nth-child(1) {
   background: #cbeded;
   color: #235857;
 }
@@ -178,7 +227,7 @@
 .staff-table button:nth-child(3) {
   background: #ffdada;
   color: #b12828;
-}
+} */
 
 /* ===================================================
    WEEKLY SCHEDULE TABLE

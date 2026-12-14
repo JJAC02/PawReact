@@ -113,7 +113,7 @@ export default function Registration() {
           </form>
           <p className="login-text">
             Already have an account?
-            <Link to="/login.html">Login</Link>
+            <Link to="/login">Login</Link>
           </p>
         </div>
       </div>

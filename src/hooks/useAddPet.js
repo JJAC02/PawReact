@@ -20,7 +20,7 @@ export function useAddPet() {
         },
       })
       window.alert('Pet added!')
-      navigate('/customer/dashboard-dev.html')
+      navigate('/customer/dashboard')
     },
   )
   return { petForm: { onSubmit } }

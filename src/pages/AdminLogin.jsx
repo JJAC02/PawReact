@@ -71,7 +71,7 @@ export default function AdminLogin() {
               </button>
             </form>
             <p className="switch-page">
-              <Link to="/login.html">Back to Customer Login</Link>
+              <Link to="/login">Back to Customer Login</Link>
             </p>
           </div>
         </div>
