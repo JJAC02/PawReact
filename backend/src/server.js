@@ -7,6 +7,7 @@ const env = require("dotenv");
 env.config();
 const PORT = process.env.PORT || 3000;
 
+app.set("trust proxy", "loopback");
 app.use(cors());
 app.use(express.json());
 
@@ -21,6 +22,10 @@ const loyaltyRoutes = require("./routes/loyalty.routes");
 const groomerRoutes = require("./routes/groomer.routes");
 
 const api = express.Router();
+
+api.get("/health", (_req, res) => {
+    res.json({ status: "ok" });
+});
 
 api.use("/users", userRoutes);
 api.use("/auth", authRoutes);
@@ -40,6 +45,6 @@ app.use((req, res) => {
     });
 });
 
-app.listen(PORT, () => {
-    console.log(`Server running on http://localhost:${PORT}`);
+app.listen(PORT, "127.0.0.1", () => {
+    console.log(`Server running on http://127.0.0.1:${PORT}`);
 });
