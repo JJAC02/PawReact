@@ -11,7 +11,7 @@ export default function ServiceBuildYourOwnGroomingSection() {
       <div className="stats-progress addon-panel" id="servicesContainer">
         <Services />
       </div>
-      <Link to="/login.html" className="btn-gold addon-cta">
+      <Link to="/login" className="btn-gold addon-cta">
         Ready? Book A Session Now
       </Link>
     </section>

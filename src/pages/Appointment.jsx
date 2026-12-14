@@ -70,7 +70,7 @@ export default function Appointment() {
               your appointment progresses..
             </p>
             <div className="summary-box">
-              <Link to="/login.html" className="main-btn">
+              <Link to="/login" className="main-btn">
                 Book Appointment
                 <i className="fa-solid fa-arrow-right" />
               </Link>

@@ -15,7 +15,7 @@ export default function HomeAbout() {
           grooming needs. From pet profiles to appointments, Pawlendar keeps everything organized
           and easy to access for our furbabies and parents.
         </p>
-        <Link className="btn-primary" to="/about.html">
+        <Link className="btn-primary" to="/about">
           Explore More
         </Link>
       </div>

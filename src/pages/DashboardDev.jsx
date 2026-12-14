@@ -33,7 +33,7 @@ export default function DashboardDev() {
               </div>
               <div className="pet-grid">
                 <Pets />
-                <Link to="/customer/add-pets-menu.html" className="pet-card add-pet-card">
+                <Link to="/customer/pets" className="pet-card add-pet-card">
                   <i className="fa-solid fa-plus" />
                   <span>Add Pet</span>
                 </Link>

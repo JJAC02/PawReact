@@ -16,7 +16,7 @@ export default function AdminStaff() {
     <PageDocument title="Pawlendar | Staff Management" stylesheets={stylesheets}>
       <div id="app" style={{ display: 'none' }} {...bindings.app}>
         <header className="navbar">
-          <Link to="/admin/admin-dashboard.html" className="brand brand-dark">
+          <Link to="/admin/dashboard" className="brand brand-dark">
             <svg width="30" height="30" viewBox="0 0 30 30" fill="none">
               <ellipse cx="15" cy="18" rx="6.5" ry="5.5" fill="var(--clay)" />
               <circle cx="8.5" cy="9.5" r="3" fill="var(--clay)" />
@@ -36,7 +36,7 @@ export default function AdminStaff() {
           <div className="staff-content">
             <h1>Staff Management</h1>
             <p>Manage groomers, their information, and weekly availability.</p>
-            <Link to="/admin/admin-staff-form.html" className="add-staff-btn">
+            <Link to="/admin/staff/new" className="add-staff-btn">
               <i className="fa-solid fa-plus" />
               Add Groomer
             </Link>

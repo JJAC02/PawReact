@@ -18,7 +18,7 @@ export function useResource(path, authenticated = false, revision = 0) {
         if (controller.signal.aborted) return
         if (authenticated && [401, 403].includes(error.status)) {
           clearSession()
-          navigate(pathname.startsWith('/admin') ? '/admin' : '/login.html', { replace: true })
+          navigate(pathname.startsWith('/admin') ? '/admin' : '/login', { replace: true })
         }
         setResult({ path, revision, error })
       },

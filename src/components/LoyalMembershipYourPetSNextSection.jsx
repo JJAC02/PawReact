@@ -9,10 +9,10 @@ export default function LoyalMembershipYourPetSNextSection() {
         <p>Book another grooming session and move one paw closer to Gold.</p>
       </div>
       <div className="cta-actions">
-        <Link to="/customer/dashboard-dev.html" className="outline-btn">
+        <Link to="/customer/dashboard" className="outline-btn">
           Back to dashboard
         </Link>
-        <Link to="/appointment.html" className="main-btn">
+        <Link to="/appointment" className="main-btn">
           Book appointment
         </Link>
       </div>

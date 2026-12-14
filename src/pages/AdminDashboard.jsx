@@ -16,7 +16,7 @@ export default function AdminDashboard() {
     <PageDocument title="Pawlendar | Admin Dashboard" stylesheets={stylesheets}>
       <div id="app" style={{ display: 'none' }} {...bindings.app}>
         <header className="navbar">
-          <Link to="/admin/admin-dashboard.html" className="brand brand-dark">
+          <Link to="/admin/dashboard" className="brand brand-dark">
             <svg width="30" height="30" viewBox="0 0 30 30" fill="none">
               <ellipse cx="15" cy="18" rx="6.5" ry="5.5" fill="var(--clay)" />
               <circle cx="8.5" cy="9.5" r="3" fill="var(--clay)" />

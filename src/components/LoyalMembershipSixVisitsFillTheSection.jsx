@@ -15,7 +15,7 @@ export default function LoyalMembershipSixVisitsFillTheSection({ bindings }) {
           the way to Gold.
         </p>
         <div className="hero-actions">
-          <Link to="/appointment.html" className="main-btn">
+          <Link to="/appointment" className="main-btn">
             Book a visit
           </Link>
           <a href="#tiers" className="text-link">

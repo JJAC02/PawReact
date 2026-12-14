@@ -139,7 +139,7 @@ export function useAdminCalendar() {
     modalGroomer: text(event?.extendedProps.groomer),
     modalStatus: text(event?.extendedProps.status),
     manageBtn: {
-      onClick: () => navigate('/admin/admin-appointment.html?id=' + encodeURIComponent(event.id)),
+      onClick: () => navigate('/admin/appointments?id=' + encodeURIComponent(event.id)),
     },
   }
 }

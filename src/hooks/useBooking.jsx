@@ -75,7 +75,7 @@ export function useBooking() {
       },
     })
     window.alert('Appointment booked successfully!')
-    navigate('/customer/dashboard-dev.html')
+    navigate('/customer/dashboard')
   })
   return {
     form: { onSubmit },

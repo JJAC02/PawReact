@@ -17,7 +17,7 @@ export default function HomeHero() {
           organized place. Every furbaby deserves their own spa day.
         </p>
         <div className="btn-row">
-          <Link className="btn-primary" to="/login.html">
+          <Link className="btn-primary" to="/login">
             Book Appointment
           </Link>
         </div>
