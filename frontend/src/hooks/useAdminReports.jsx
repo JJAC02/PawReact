@@ -137,6 +137,7 @@ export function useAdminCalendar() {
     modalPet: text(event?.title),
     modalOwner: text(event?.extendedProps.owner),
     modalGroomer: text(event?.extendedProps.groomer),
+    modalService: text(event?.extendedProps.items || '—'),
     modalStatus: text(event?.extendedProps.status),
     manageBtn: {
       onClick: () => navigate('/admin/admin-appointment?id=' + encodeURIComponent(event.id)),

@@ -75,6 +75,7 @@ export default function AdminAppointment() {
                   <th>Date</th>
                   <th>Time</th>
                   <th>Groomer</th>
+                  <th>Service / Package</th>
                   <th>Status</th>
                   <th>Payment</th>
                   <th>Total</th>

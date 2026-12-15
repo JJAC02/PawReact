@@ -317,6 +317,7 @@ export function useAdminAppointments() {
                 date.toLocaleDateString(),
                 date.toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' }),
                 groomerName(item),
+                item.items || '—',
                 <span className={`status-badge ${formatStatus(item.status)}`}>{item.status}</span>,
                 payment,
                 '₱' + item.total_price,
@@ -345,7 +346,7 @@ export function useAdminAppointments() {
           )
         })
       ) : (
-        <EmptyRow columns={10} resource={resource} />
+        <EmptyRow columns={11} resource={resource} />
       ),
     ),
   }

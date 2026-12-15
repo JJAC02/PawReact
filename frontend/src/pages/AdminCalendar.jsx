@@ -66,6 +66,10 @@ export default function AdminCalendar() {
                 <p id="modalGroomer" {...bindings.modalGroomer} />
               </div>
               <div className="detail">
+                <strong>Service / Package</strong>
+                <p id="modalService" {...bindings.modalService} />
+              </div>
+              <div className="detail">
                 <strong>Status</strong>
                 <p id="modalStatus" {...bindings.modalStatus} />
               </div>
